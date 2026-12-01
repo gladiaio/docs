@@ -636,6 +636,58 @@
     {
       "source": "/chapters/live-stt/multiple-channels",
       "destination": "/chapters/limits-and-specifications/multiple-channels"
+    },
+    {
+      "source": "/chapters/audio-intelligence/pages/named entity recognition",
+      "destination": "/chapters/audio-intelligence/named-entity-recognition"
+    },
+    {
+      "source": "/chapters/audio-intelligence/pages/named-entity-recognition",
+      "destination": "/chapters/audio-intelligence/named-entity-recognition"
+    },
+    {
+      "source": "/chapters/audio-intelligence/named-entity-recognitio",
+      "destination": "/chapters/audio-intelligence/named-entity-recognition"
+    },
+    {
+      "source": "/chapters/audio-intelligence/pages/sentiment analysis",
+      "destination": "/chapters/audio-intelligence/sentiment-analysis"
+    },
+    {
+      "source": "/chapters/audio-intelligence/pages/sentiment-analysis",
+      "destination": "/chapters/audio-intelligence/sentiment-analysis"
+    },
+    {
+      "source": "/chapters/audio-intelligence/pages/audio to llm",
+      "destination": "/chapters/audio-intelligence/audio-to-llm"
+    },
+    {
+      "source": "/chapters/audio-intelligence/pages/audio-to-llm",
+      "destination": "/chapters/audio-intelligence/audio-to-llm"
+    },
+    {
+      "source": "/chapters/audio-intelligence/pages/structured data extraction",
+      "destination": "/chapters/audio-intelligence/audio-to-llm"
+    },
+    {
+      "source": "/chapters/audio-intelligence/pages/structured-data-extraction",
+      "destination": "/chapters/audio-intelligence/audio-to-llm"
+    },
+    {
+      "source": "/chapters/audio-intelligence/pages/chapterization",
+      "destination": "/chapters/audio-intelligence/audio-to-llm"
+    },
+    {
+      "source": "/chapters/audio-intelligence/pages/summarization",
+      "destination": "/chapters/audio-intelligence/summarization"
+    },
+    {
+      "source": "/chapters/audio-intelligence/pages/translation",
+      "destination": "/chapters/audio-intelligence/translation"
+    },
+    {
+      "source": "/chapters/limits-and-specifications/supported-files-duration",
+      "destination": "/chapters/limits-and-specifications/supported-formats"
     }
   ]
 }
