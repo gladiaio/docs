@@ -12,8 +12,8 @@ Gladia limits concurrent transcription work separately from API request rate and
 
 These plan limits separate **usage allowance**, **active concurrency**, and **queued requests**:
 
-- **Free accounts:** 3 concurrent pre-recorded jobs and 1 live session.
-- **Paid defaults:** 25 parallel pre-recorded jobs and 30 live sessions; up to 300 additional async requests can queue.
+- **Free accounts:** 5 concurrent pre-recorded jobs and 5 live sessions.
+- **Paid defaults:** 25 parallel pre-recorded jobs and 50 live sessions; up to 300 additional async requests can queue.
 - Queued requests are separate from active parallel jobs.
 - **Enterprise** concurrency is agreed on demand. See [pricing](https://www.gladia.io/pricing) for current plans.
 
@@ -33,7 +33,7 @@ For pre-recorded jobs, a **200** on `POST` or a [`transcription.created`](/api-r
 
 | API                   | Default         |
 | --------------------- | -------------------------------- |
-| Live (WebSocket)      | 30 concurrent sessions           |
+| Live (WebSocket)      | 50 concurrent sessions           |
 | Pre-recorded (async)  | 25 parallel jobs + 300 queued    |
 
 <Note>
